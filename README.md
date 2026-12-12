@@ -10,7 +10,7 @@ Coverage is about 2,700 sources in 70+ countries, densest in the United States. 
 
 ![Address points in central Lisbon, Portugal](docs/screenshot-lisbon.png)
 
-*Central Lisbon, Portugal: 9,322 address points from the plugin. The Source licences output named one source here, pt/countrywide (Instituto Nacional de Estatística, CC BY 4.0).*
+*Downtown Lisbon (Bairro Alto, Chiado and Rossio), Portugal: 9,322 address points in this view. The Source licences output named one source here, pt/countrywide (Instituto Nacional de Estatística, CC BY 4.0). The larger area in the command-line example below returned 100,376 points on 2026-12-12; Portugal's data has one point per dwelling, so many points share one entrance.*
 
 ## Install
 
